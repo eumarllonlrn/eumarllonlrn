@@ -2,7 +2,7 @@
 
 # Marllon Lorran
 
-**Estudante de Engenharia de Software** na **UNIPÊ** · Foco em **back-end Java** · João Pessoa, PB, Brasil
+**Estudante de Engenharia de Software** na **UNIPÊ** · Foco em **Backend Java** · João Pessoa, PB, Brasil
 
 <a href="https://www.linkedin.com/in/eumarllonlrn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:eumarllonlrn3@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
@@ -14,7 +14,7 @@
 
 ### ☕ Sobre mim
 
-Sou estudante de Engenharia de Software e estou direcionando minha carreira para o desenvolvimento **back-end com Java e Spring Boot**.
+Sou estudante de Engenharia de Software e estou direcionando minha carreira para o desenvolvimento **Backend com Java e Spring Boot**.
 
 Também tenho prática com Linux, linha de comando, Git, SQL e fundamentos de redes, uma base útil para desenvolver e operar aplicações.
 
@@ -23,7 +23,7 @@ Também tenho prática com Linux, linha de comando, Git, SQL e fundamentos de re
 | Etapa | Foco | Status |
 | :-- | :-- | :-- |
 | 1. Fundamentos | Java, orientação a objetos, SQL e Git | 🟢 Em andamento |
-| 2. Back-end | Spring Boot, APIs REST e Spring Data JPA | 🔜 Próximo |
+| 2. Backend | Spring Boot, APIs REST e Spring Data JPA | 🔜 Próximo |
 | 3. Qualidade e entrega | Testes (JUnit), Docker e CI/CD | 🎯 Objetivo |
 
 ### 🛠️ Ferramentas e tecnologias
@@ -42,4 +42,4 @@ Projetos em Java e Spring Boot serão publicados aqui conforme eu avançar nos e
 ### 📌 Atualmente
 
 - 📚 Estudando Java e Spring Boot
-- 🤝 Aberto a oportunidades de estágio em desenvolvimento back-end
+- 🤝 Aberto a oportunidades de estágio em desenvolvimento Backend
