@@ -16,7 +16,7 @@
 
 Sou estudante de Engenharia de Software e estou direcionando minha carreira para o desenvolvimento **Backend com Java e Spring Boot**.
 
-Também tenho prática com Linux, linha de comando, Git, SQL e fundamentos de redes, uma base útil para desenvolver e operar aplicações.
+Também tenho prática com Linux, linha de comando, Git e SQL, uma base útil para desenvolver e operar aplicações Backend.
 
 ### 🧭 Trilha de estudos
 
