@@ -35,7 +35,7 @@ Também tenho prática com Linux, linha de comando, Git, SQL e fundamentos de re
 | Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
 | **Banco de dados de um sistema de gestão hoteleira** *(acadêmico)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
-| [Formulário de contato](https://github.com/eumarllonlrn/college-contact-form) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlrn.github.io/college-contact-form/) | HTML · CSS · JavaScript |
+| [Formulário de contato](https://github.com/eumarllonlrn/formulario-contato-faculdade) | Página de contato acessível, com validação nativa, máscara de telefone e modo escuro automático · [demonstração](https://eumarllonlrn.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
 
 Projetos em Java e Spring Boot serão publicados aqui conforme eu avançar nos estudos.
 
