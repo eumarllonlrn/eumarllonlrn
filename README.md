@@ -2,52 +2,52 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Cybersecurity+Student;Linux+%C2%B7+Networking+%C2%B7+Python+%C2%B7+Bash;Blue+Team+%E2%86%92+Red+Team+%E2%86%92+Purple+Team" alt="Cybersecurity Student · Linux · Networking · Python · Bash" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Cybersecurity+Student;Linux+%C2%B7+Networking+%C2%B7+Python+%C2%B7+Bash;Blue+Team+%E2%86%92+Red+Team+%E2%86%92+Purple+Team" alt="Estudante de Cibersegurança · Linux · Redes · Python · Bash" />
 
-**Cybersecurity Student** · Software Engineering undergraduate at **UNIPÊ** · João Pessoa, PB, Brazil
+**Estudante de Cibersegurança** · Graduando em Engenharia de Software no **UNIPÊ** · João Pessoa, PB, Brasil
 
 <a href="https://www.linkedin.com/in/eumarllonlrn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlrn3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/eumarllonlrn?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="mailto:eumarllonlrn3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+<a href="https://github.com/eumarllonlrn?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
 
 </div>
 
 ---
 
-### 🛡️ About me
+### 🛡️ Sobre mim
 
-I am a Software Engineering student building a career in **cybersecurity**. I am starting on the **Blue Team** (security monitoring, log analysis, threat detection, and incident response), with the goal of moving into offensive security (**Red Team**) and, later, **Purple Team**.
+Sou estudante de Engenharia de Software e estou construindo minha carreira em **Cibersegurança**. Estou começando na **Blue Team** (monitoramento de segurança, análise de logs, detecção de ameaças e resposta a incidentes), com o objetivo de atuar em segurança ofensiva (**Red Team**) e, mais adiante, em **Purple Team**.
 
-My background includes hands-on practice with Linux, the command line, networking fundamentals, and Bash and Python scripting. That foundation supports my security studies.
+Tenho experiência prática com Linux, linha de comando, fundamentos de redes e criação de scripts em Bash e Python. Essa base sustenta meus estudos em segurança.
 
-### 🧭 Career path
+### 🧭 Trajetória profissional
 
-| Stage | Focus | Status |
+| Etapa | Foco | Status |
 | :-- | :-- | :-- |
-| 1. Foundations | Networking, Linux, Python, and Bash | 🟢 In progress |
-| 2. Blue Team | SOC operations, SIEM, log analysis, and incident response | 🔜 Next |
-| 3. Red Team | Penetration testing and offensive security | 🎯 Long-term goal |
-| 4. Purple Team | Combining offense and defense to improve detection | 🎯 Long-term goal |
+| 1. Fundamentos | Redes, Linux, Python e Bash | 🟢 Em andamento |
+| 2. Blue Team | Operações de SOC, SIEM, análise de logs e resposta a incidentes | 🔜 Próxima etapa |
+| 3. Red Team | Testes de intrusão e segurança ofensiva | 🎯 Objetivo de longo prazo |
+| 4. Purple Team | Integração entre ataque e defesa para melhorar a detecção | 🎯 Objetivo de longo prazo |
 
-### 🛠️ Tools & technologies
+### 🛠️ Ferramentas e tecnologias
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=linux,bash,python,postgres,git,github,vscode&theme=dark" alt="Linux, Bash, Python, PostgreSQL, Git, GitHub, VS Code" />
 </p>
 
-### 📂 Projects
+### 📂 Projetos
 
-| Project | Description | Technologies |
+| Projeto | Descrição | Tecnologias |
 | :-- | :-- | :-- |
-| [Cybersecurity Home Lab](https://github.com/eumarllonlrn/cybersecurity-home-lab) | Isolated Ubuntu VM where I practice Linux and Blue Team (SOC) fundamentals: lab setup, troubleshooting, file permissions, and an `auth.log` brute-force investigation | Linux · Bash · VirtualBox |
-| **Hotel management system database** *(academic)* | End-to-end database design: ER diagram, relational schema, data dictionary, and DDL/DML scripts | SQL · PostgreSQL · brModelo |
-| [Contact Form](https://github.com/eumarllonlrn/college-contact-form) | Accessible contact page with native validation, a phone mask, and automatic dark mode · [live demo](https://eumarllonlrn.github.io/college-contact-form/) | HTML · CSS · JavaScript |
+| [Home lab de Cibersegurança](https://github.com/eumarllonlrn/cybersecurity-home-lab) | VM isolada com Ubuntu onde pratico fundamentos de Linux e Blue Team (SOC), incluindo configuração do home lab, resolução de problemas, permissões de arquivos e investigação de uma tentativa de brute-force com `auth.log` | Linux · Bash · VirtualBox |
+| **Banco de dados para um sistema de gestão hoteleira** *(acadêmico)* | Projeto completo de banco de dados, com diagrama ER, esquema relacional, dicionário de dados e scripts DDL/DML | SQL · PostgreSQL · brModelo |
+| [Formulário de contato](https://github.com/eumarllonlrn/college-contact-form) | Página de contato acessível com validação nativa, máscara de telefone e modo escuro automático · [demonstração online](https://eumarllonlrn.github.io/college-contact-form/) | HTML · CSS · JavaScript |
 
-More security projects and lab write-ups will be published here as I progress through my cybersecurity studies.
+Vou publicar aqui mais projetos de segurança e relatos de atividades do home lab à medida que avanço nos estudos de Cibersegurança.
 
-### 📌 Currently
+### 📌 Atualmente
 
-- 📚 Studying networking, Linux, and security fundamentals
-- 🛡️ Preparing for entry-level SOC roles, my first step in cybersecurity
-- 🎯 Long-term goal: penetration testing and Red Team
-- 🤝 Open to cybersecurity and SOC internship opportunities
+- 📚 Estudo redes, Linux e fundamentos de segurança
+- 🛡️ Estou me preparando para vagas de entrada em SOC, meu primeiro passo em Cibersegurança
+- 🎯 Meu objetivo de longo prazo é atuar com testes de intrusão e Red Team
+- 🤝 Estou aberto a oportunidades de estágio em Cibersegurança e SOC
